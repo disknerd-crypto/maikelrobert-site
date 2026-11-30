@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maikelrobert.com.br/sitemap.xml
